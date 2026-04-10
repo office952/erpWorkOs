@@ -18,8 +18,8 @@ Thank you for your interest in contributing to erpWorkOs! We welcome contributio
 ## Reporting Bugs
 
 Please open an issue on GitHub describing:
-- The expected behaviour
-- The actual behaviour
+- The expected behavior
+- The actual behavior
 - Steps to reproduce
 - Environment details (OS, Node/Python version, etc.)
 
